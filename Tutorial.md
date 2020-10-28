@@ -89,3 +89,6 @@ image: :release-v2
 
 #nano docker-compose.yml
 #docker-compose up -d
+
+./scripts/image_build.sh  release-v2
+in place of  should filled with any name
